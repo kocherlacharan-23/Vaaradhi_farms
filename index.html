@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<!-- Font Awesome 6 CDN -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            background-color: #ececec;
+        }
+        .Container1{
+            background-color: #f38120;
+            height: 30px;
+            font-size: 17px;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            color: white;
+        }
+        .Container2{
+            background-color: #ececec;
+            display: flex;
+            justify-content: space-evenly;
+            padding: 10px;
+            position: sticky;
+            top: 0px;
+        }
+        .Child_Container1{
+            justify-content: center;
+            align-items: center;
+        }
+        .Child_Container2{
+            display: flex;
+            justify-content: center;
+            margin: 10px;
+            gap: 20px;
+            align-items: center;
+            font-size: 20px;
+            
+        }
+        .Child_Container3{
+            display: flex;
+            justify-content: center;
+            margin: 10px;
+            gap: 20px;
+            align-items: center;
+            font-size: 20px;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+        }
+        a:hover{
+            color: orange;
+        }
+        .Container3{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 25px;
+        }
+        .Container4{
+            display: flex;
+            justify-content: flex-start;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .Container4 .c1 {
+      color: orange;
+      text-decoration: none;
+      margin-right: 5px;
+    }
+
+        .Container4 .c2 {
+      color: black;
+      text-decoration: none;
+    }
+        .Container5{
+            display: flex;
+
+            
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+        .Child_Container5{
+            display: flex;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding-left: 5px;
+            padding-right: 5px;
+            padding-bottom: 3px;
+            align-items: center;
+            gap: 5px;
+            margin-left:25px;
+            
+        }
+        .Child_Container6{
+            justify-content:center;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            display: flex;
+            padding: 30px;
+            gap: 20px;
+        }
+        .Child_Container7{
+            padding: 10px;
+        }
+        .Container6{
+            display: grid;
+            grid-template-columns: 20% 80%;
+            grid-template-rows: 100%;
+            gap: 20px;
+            
+        }
+        .Grand_Child{
+            display: flex;
+            gap: 60px;
+        }
+         .Grand_Child1{
+            display: flex;
+            gap: 60px;
+         }
+        button{
+            font-size: 20px;
+            border: 1px solid black;
+            border-radius: 10px;
+            background-color: black;
+            color: white;
+        }
+        .Child_Container9{
+            display: flex;
+            gap: 50px;
+            text-align: center;
+            flex-wrap: wrap;
+            height: 500px;
+        }
+        .Child_Container10{
+            display: flex;
+            height: 400px;
+        }
+        .Child_Container11{
+            display: flex;
+        }
+        .Child_Container12{
+            display: flex;
+        }
+        .Child_Container13{
+            display: flex;
+           
+        }
+        .Child_Container14{
+            display: flex;
+        }
+        .Container_Summary p{
+            font-weight: bold;
+        }
+        .Child_Grand6{
+            border: 1px solid white; 
+            background-color: white; 
+            height: 480px;
+        }
+        .Container_footer{
+            background-color: #f38120; 
+            width: 100vw; 
+            justify-content: center; 
+            align-items: center; 
+            display: flex; 
+             margin-top: 350px; 
+             border-bottom:1px solid white; 
+        }
+        .Container_Summary{
+            display: flex; 
+            justify-content: space-evenly; 
+            background-color: #f38120; 
+            width: 100vw;
+        }
+        .Container_copyright{
+            background-color: #f38120; 
+            width: 90vw; 
+            padding: 0; 
+            color: white; 
+            font-weight: bold; 
+            display: flex; 
+            flex-direction: column; 
+            padding-left: 150px;
+        }
+        #Contain:hover{
+            color:#f38120;
+        }
+        .Container_Summary p:hover{
+            padding-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <section class="Container1">
+        <marquee><i class="fa fa-smile" style="color: gold;"></i> Over 1500+ Happy Customers & Counting</marquee>
+    </section>
+    <section class="Container2">
+        <section Class="Child_Container1">
+            <img src="	https://vaaradhifarms.com/cdn/shop/files/VF_logo_final-02.png?v=1737443815&width=320" alt="Error" width="55%" height="80%">
+        </section>
+        <section Class="Child_Container2">
+            <a href="#">Home</a>
+            <a href="#">View Collection</a>
+            <a href="#">Shop All</a>
+            <a href="#">FAQ</a>
+            <a href="#">Track your order</a>
+            <a href="#">Contact us</a>
+        </section>
+        <section Class="Child_Container3">
+            <i class="fa fa-search" id="Contain"></i>  <i class="fa fa-user"></i> <i class="fa fa-shopping-cart" id="Contain"></i>
+        </section>
+    </section>
+    <hr style="border: 1px solid black; position: sticky; top: 100px;">
+    <section class="Container3">
+        <h1> Shop All</h1>
+    </section>
+    <section class="Container4" style="display: flex; padding-left: 30px;">
+        <a href="#" class="c1">Home</a>
+        <a href="/" class="c2">/Shop all</a>
+    </section>
+    <Section class="Container5">
+        <section Class="Child_Container5">
+            <p> <i class="fa fa-filter"></i></p>
+            <h3>Filter</h3>
+        </section>
+        <section Class="Child_Container6" style="padding-left: 680px;">
+            <p>99 Products</p>
+            <img src="Roman1.png" alt="Error" width="25px" height="25px" >
+            <img src="Roman2.png" alt="Error" width="25px" height="25px" >
+            <img src="Roman3.webp" alt="Error" width="25px" height="26px">
+            <img src="Roman4.png" alt="Error" width="25px" height="25px">
+
+            <select value="Sort"  style="font-size: 22px; border-radius: 10px; padding-left: 15px;">
+                <option value="Sort" style="font-size: 17px;">Sort</option>
+                <option value="Featured" style="font-size: 17px;">Feautered</option>
+                <option value="SElele" style="font-size: 17px;">Honey</option>
+            </select>
+            
+        </section>
+        <section class="Child_Container7" style="margin-right: 50px; padding-right: 50px;">
+            
+        
+        </section>
+    </Section>
+    <hr>
+    <section class="Container6" style="margin-left: 35px">
+        <section Class="Child_Container8" >
+            <h2>Availability</h2>
+            <input type="checkbox" name="" value="In Stock">In Stock<br>
+            <input type="checkbox" name="" value="Out Of Stock">Out Of Stock
+            <hr>
+            <h2>Price</h2>
+            <input type="range" name="range" min="0" max="3500">
+            <section class="Grand_Child">
+            <h2>From</h2>
+            <h2>To</h2>
+            </section>
+            <section class="Grand_Child1">
+            <p style="border: 1px solid black; padding: 10px;"><i class="fas fa-indian-rupee-sign"></i>  0.00</p>
+            <p style="border: 1px solid black; padding: 10px;"><i class="fas fa-indian-rupee-sign"></i>  3450.00</p>
+            </section>
+            <hr>
+            <h2>Collection</h2>
+            <input type="checkbox" name="" value="Ghee">Ghee<br>
+            <input type="checkbox" name="" value="Ghee">Honey<br>
+            <input type="checkbox" name="" value="Ghee">Pickles<br>
+            <input type="checkbox" name="" value="Ghee">Sweets and Snacks<br>
+            <input type="checkbox" name="" value="Ghee">Sweetner And Salt
+             <p style="font-size: 20px; color: #f38120; ">+Show More</p>
+            <hr>
+            <h2>Qunatity</h2>
+            <input type="checkbox" name="" value="3G">3G<br>
+            <input type="checkbox" name="" value="25G">25G<br>
+            <input type="checkbox" name="" value="50G">50G<br>
+            <input type="checkbox" name="" value="100G">100G<br>
+            <input type="checkbox" name="" value="200G">200G 
+            <p style="font-size: 20px; color: #f38120; ">+Show More</p>
+        </section>
+
+
+        <section class="Child_Container9" style="gap: 20px; padding-left: 30px;">
+            <section class="Child_Grand" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="	https://vaaradhifarms.com/cdn/shop/files/20250422_145310.png?v=1745565198&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Farm Fresh Raw Natural Honey</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm" >1000gm</option>
+                <option value="1000gm">750gm</option>
+                <option value="1000gm">500gm</option>
+                <option value="1000gm">250gm</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  959   <strike style="color: gray; ">Rs.1000</strike></h3>
+            <button>Add to Cart</button>
+            </section>
+
+            <section class="Child_Container10">
+                <section class="Child_Grand8" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="	https://vaaradhifarms.com/cdn/shop/files/20250423_202558_1.png?v=1745565566&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>A2 Desi Cow Cultured Ghee</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1000ml</option>
+                <option value="1000gm">750ml</option>
+                <option value="1000gm">500ml</option>
+                <option value="1000gm">250ml</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  3400</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container11">
+                <section class="Child_Grand7" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="	https://vaaradhifarms.com/cdn/shop/files/20250405_164532.png?v=1743859831&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold; "></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Wild Raw Forest Honey</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1kg</option>
+                <option value="1000gm">2kg</option>
+                <option value="1000gm">5kg</option>
+                <option value="1000gm">7kg</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  1140</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container12">
+                <section class="Child_Grand0" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/Adityark_a_bag_of_a_tan_colored_product_filled_with_turmeric_ki_30bdb482-db0c-4404-8b6c-cb59bec40502.png?v=1685016262&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Unprocessed Natural Turmeric</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1kg</option>
+                <option value="1000gm">2kg</option>
+                <option value="1000gm">5kg</option>
+                <option value="1000gm">7kg</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  445</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container13">
+                <section class="Child_Grand1" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/image_519177bc-9938-4cfb-b9ad-8b723ca31af2.png?v=1689100808&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Natural Red Chilli Powder</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1kg</option>
+                <option value="1000gm">2kg</option>
+                <option value="1000gm">5kg</option>
+                <option value="1000gm">7kg</option>
+            </select>
+            <h3 style="padding-right: 20px;"><i class="fas fa-indian-rupee-sign"></i>  845 <strike style="color: gray; ">Rs.1000</strike></h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container14">
+                <section class="Child_Grand2" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="	https://vaaradhifarms.com/cdn/shop/files/20250423_202638.png?v=1745565465&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Small bee forest honey</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1000gm</option>
+                <option value="1000gm">750gm</option>
+                <option value="1000gm">500gm</option>
+                <option value="1000gm">250gm</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  1325</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container14">
+                <section class="Child_Grand3" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/WhatsApp_Image_2024-09-24_at_11.20.47_PM.jpg?v=1727416947&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Lakshman Phal Juice</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1000ml</option>
+                <option value="1000gm">750ml</option>
+                <option value="1000gm">500ml</option>
+                <option value="1000gm">250ml</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  1325 <strike style="color: gray; ">Rs.1600</strike></h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container15">
+                <section class="Child_Grand4" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/ecommified_Indian_dry_Saffron_-_kesar_on_a_brown_bowl_kitchen_b_bc1c5136-f9e9-4f28-8a0f-51d3308b093d.png?v=1705982784&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Authentic Kashmiri Saffron 1gm</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1000ml</option>
+                <option value="1000gm">750ml</option>
+                <option value="1000gm">500ml</option>
+                <option value="1000gm">250ml</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  565</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container16">
+                <section class="Child_Grand5" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/deepixelstudios_wild_turmeric_powder_in_a_pouch_1080x1080_6ffdbe7d-eba2-434a-940f-9d40d1290ee2.png?v=1714064230&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Forest Turmeric Powder</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1000gm</option>
+                <option value="1000gm">750gm</option>
+                <option value="1000gm">500mg</option>
+                <option value="1000gm">250mg</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  320</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container17">
+                <section class="Child_Grand6.2" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/42bellampowder.png?v=1730945058&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Jaggery Powder</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1kg</option>
+                <option value="1000gm">2kg</option>
+                <option value="1000gm">5kg</option>
+                <option value="1000gm">7kg</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  190</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container17">
+                <section class="Child_Grand6.1" style="border: 1px solid white; background-color: white; height: 480px;">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/LIP_BALM_ORIGINAL_TYPE_3.png?v=1750331198&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Bee Wax Lip Balm Original</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1kg</option>
+                <option value="1000gm">2kg</option>
+                <option value="1000gm">5kg</option>
+                <option value="1000gm">7kg</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  279 <strike style="color: gray; ">Rs.500</strike></h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+
+        <section class="Child_Container17">
+                <section class="Child_Grand6">
+            <img src="https://vaaradhifarms.com/cdn/shop/files/LIP_BALM_ORIGINAL_TYPE_3.png?v=1750331198&width=400" alt="Error" width="250px" height="250px">
+            <p><i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: gold;"></i> <i class="fas fa-star" style="color: black;"></i></p>
+            <h3>Bee Wax Lip Balm Original</h3>
+            <select style="font-size: 20px; width: 80%;">
+                <option value="1000gm">1kg</option>
+                <option value="1000gm">2kg</option>
+                <option value="1000gm">5kg</option>
+                <option value="1000gm">7kg</option>
+            </select>
+            <h3><i class="fas fa-indian-rupee-sign"></i>  279</h3>
+            <button>Add to Cart</button>
+            </section>
+        </section>
+        </section>
+<section>
+            <div class="Container_footer">
+                <img src="	https://vaaradhifarms.com/cdn/shop/files/VF_logo_final-02.png?v=1737443815&width=360" alt="error" width="13%">
+                
+            </div>
+            <div class="Container_Summary" style="border-bottom: 1px solid white;">
+                <div class="Container_Summary1" style="color: white;">
+                <h3>Quick Links</h3>
+                <p>Home</p>
+                <p>View Collection</p>
+                <p>Shop All</p>
+                <p>FAQ</p>
+                <P>Track Your Order</P>
+                <p>Contact Us</p>
+                </div>
+
+                <div class="Container_Summary1" style="color: white; ">
+                    <h3>Customer Care</h3>
+                    <p>FAQ</p>
+                    <p>Shipping Policy</p>
+                    <p>Refund Policy</p>
+                    <p>Cancellation Policy</p>
+                    <p>Privacy Policy</p>
+                    <p>Terms of Service</p>
+                    <p>Contact Information</p>
+                    <p>Wild forest honey certificate</p>
+                    <p>Dark Forest Honey Certificate</p>
+
+                    
+                </div>
+               
+                </div>
+                     <div class="Container_copyright">
+                    <p>Copyright© 2025 Vaaradhi Farms</p>
+                    <p>Built by Ecommified.in</p>
+                </div>
+        </section>
+
+
+    
+
+</body>
+</html>
